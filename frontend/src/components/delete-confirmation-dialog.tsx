@@ -1,15 +1,15 @@
 import { useTranslation } from 'react-i18next'
 import { Trash2 } from 'lucide-react'
 
-import { Button } from '@/components/ui/button'
 import {
+  Button,
   Dialog,
   DialogContent,
   DialogDescription,
   DialogFooter,
   DialogHeader,
   DialogTitle,
-} from '@/components/ui/dialog'
+} from '@launchkit/design-system'
 
 type DeleteConfirmationDialogProps = {
   open: boolean

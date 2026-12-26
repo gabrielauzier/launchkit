@@ -10,34 +10,31 @@ import { TimezoneSelect } from '@/components/timezone-select'
 import { useAuth } from '@/contexts/auth-context'
 import { useWorkspace } from '@/contexts/workspace-context'
 import { useLocalAuthEnabled } from '@/hooks/use-local-auth'
-import { Button } from '@/components/ui/button'
-import { Input } from '@/components/ui/input'
-import { Label } from '@/components/ui/label'
-import { Avatar, AvatarFallback } from '@/components/ui/avatar'
-import { Badge } from '@/components/ui/badge'
-import { Skeleton } from '@/components/ui/skeleton'
-import { IconPicker } from '@/components/icon-picker'
-import { IconBadge } from '@/components/icon-badge'
 import {
+  Button,
+  Input,
+  Label,
+  Avatar,
+  AvatarFallback,
+  Badge,
+  Skeleton,
   Popover,
   PopoverContent,
   PopoverTrigger,
-} from '@/components/ui/popover'
-import {
   Select,
   SelectContent,
   SelectItem,
   SelectTrigger,
   SelectValue,
-} from '@/components/ui/select'
-import {
   Dialog,
   DialogContent,
   DialogDescription,
   DialogFooter,
   DialogHeader,
   DialogTitle,
-} from '@/components/ui/dialog'
+} from '@launchkit/design-system'
+import { IconPicker } from '@/components/icon-picker'
+import { IconBadge } from '@/components/icon-badge'
 import { AlertTriangle, Archive, Plus, Save, Trash2, Users } from 'lucide-react'
 import { SUPPORTED_LANGS } from '@/lib/i18n'
 import type { WorkspaceMember, WorkspaceRole } from '@/types'

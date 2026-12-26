@@ -338,7 +338,7 @@
     },
     "intro": "Every building block shipped with the template, rendered with the live theme. Toggle dark mode and the language to check both.",
     "primitives": {
-      "description": "The shadcn/radix components in components/ui.",
+      "description": "The shadcn/radix components of @launchkit/design-system.",
       "title": "Primitives"
     },
     "title": "Components"

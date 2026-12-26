@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { screen } from '@testing-library/react'
 import { renderWithProviders, t } from '@/test/utils'
-import { TooltipProvider } from '@/components/ui/tooltip'
+import { TooltipProvider } from '@launchkit/design-system'
 import ComponentsShowcasePage from './index'
 
 describe('ComponentsShowcasePage', () => {

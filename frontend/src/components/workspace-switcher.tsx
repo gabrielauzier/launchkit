@@ -9,10 +9,10 @@ import { workspaces as workspacesApi } from '@/lib/api'
 import { resolveSupportedLang, SUPPORTED_LANGS } from '@/lib/i18n'
 import { isDesktop } from '@/lib/platform'
 import { cn } from '@/lib/utils'
-import { Button } from '@/components/ui/button'
-import { Input } from '@/components/ui/input'
-import { Label } from '@/components/ui/label'
 import {
+  Button,
+  Input,
+  Label,
   DropdownMenu,
   DropdownMenuContent,
   DropdownMenuItem,
@@ -23,15 +23,13 @@ import {
   DropdownMenuSubContent,
   DropdownMenuSubTrigger,
   DropdownMenuTrigger,
-} from '@/components/ui/dropdown-menu'
-import {
   Dialog,
   DialogContent,
   DialogDescription,
   DialogFooter,
   DialogHeader,
   DialogTitle,
-} from '@/components/ui/dialog'
+} from '@launchkit/design-system'
 import {
   Check,
   ChevronsUpDown,

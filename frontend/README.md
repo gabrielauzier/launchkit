@@ -16,7 +16,7 @@ npm run build
 | Path | What lives there |
 |---|---|
 | `src/App.tsx` | Routes. Public routes (setup, login, register, OIDC callback) sit outside `ProtectedRoute`; everything else renders inside `AppLayout`. |
-| `src/components/ui/` | shadcn/Radix primitives (button, dialog, select, table, …). |
+| `@launchkit/design-system` | Base components (button, dialog, select, table, …), from the [launchkit-design-system](https://github.com/gabrielauzier/launchkit-design-system) repository, pinned to a tag in `package.json`. Import them from the package entry only. |
 | `src/components/charts/` | Chart library on Recharts and d3-sankey, with a colour-blind-safe palette. |
 | `src/components/` | App-level components: layout, workspace switcher, command palette, auth dialogs, file dropzone, icon picker. |
 | `src/pages/` | One file per route. `pages/showcase/` is the `/components` catalogue. |

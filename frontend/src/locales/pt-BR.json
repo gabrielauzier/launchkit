@@ -338,7 +338,7 @@
     },
     "intro": "Todos os blocos de construção do template, renderizados com o tema atual. Alterne o modo escuro e o idioma para conferir os dois.",
     "primitives": {
-      "description": "Os componentes shadcn/radix em components/ui.",
+      "description": "Os componentes shadcn/radix do @launchkit/design-system.",
       "title": "Primitivos"
     },
     "title": "Componentes"

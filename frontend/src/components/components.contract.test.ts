@@ -37,7 +37,8 @@ describe('component modules', () => {
   it('finds the component tree', () => {
     // If a refactor moves components elsewhere, this suite would silently
     // pass over an empty list.
-    expect(paths.length).toBeGreaterThan(50)
+    // The base components left for @launchkit/design-system, which tests its own.
+    expect(paths.length).toBeGreaterThan(25)
   })
 
   for (const path of paths) {

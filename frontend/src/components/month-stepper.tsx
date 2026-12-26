@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import { shiftMonth, monthLabel } from '@/lib/month-utils'
-import { Popover, PopoverTrigger, PopoverContent } from '@/components/ui/popover'
-import { MonthPicker } from '@/components/ui/monthpicker'
+import { Popover, PopoverTrigger, PopoverContent, MonthPicker } from '@launchkit/design-system'
 import { resolveDateFnsLocale } from '@/lib/date-fns-locale'
 
 interface MonthStepperProps {

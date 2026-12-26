@@ -13,7 +13,7 @@ const SECTIONS = ['foundations', 'primitives', 'forms', 'composed', 'charts'] as
 /**
  * Living catalogue of every component the template ships, rendered with the
  * real theme. Use it as a reference when building pages and as a visual
- * regression check after touching tokens or `components/ui`.
+ * regression check after touching tokens or bumping `@launchkit/design-system`.
  */
 export default function ComponentsShowcasePage() {
   const { t } = useTranslation()

@@ -4,15 +4,27 @@ import { useForm } from 'react-hook-form'
 import { zodResolver } from '@hookform/resolvers/zod'
 import { z } from 'zod'
 import { toast } from 'sonner'
-import { Button } from '@/components/ui/button'
-import { Calendar } from '@/components/ui/calendar'
-import { DatePickerInput } from '@/components/ui/date-picker-input'
-import { DateRangePicker } from '@/components/ui/date-range-picker'
-import { Form, FormControl, FormDescription, FormField, FormItem, FormLabel, FormMessage } from '@/components/ui/form'
-import { Input } from '@/components/ui/input'
-import { MonthPicker } from '@/components/ui/monthpicker'
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select'
-import { Switch } from '@/components/ui/switch'
+import {
+  Button,
+  Calendar,
+  DatePickerInput,
+  DateRangePicker,
+  Form,
+  FormControl,
+  FormDescription,
+  FormField,
+  FormItem,
+  FormLabel,
+  FormMessage,
+  Input,
+  MonthPicker,
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+  Switch,
+} from '@launchkit/design-system'
 import { MonthStepper } from '@/components/month-stepper'
 import { useDateLocale } from '@/hooks/use-display-locale'
 import { resolveDateFnsLocale } from '@/lib/date-fns-locale'
@@ -137,10 +149,10 @@ export function FormsSection() {
   return (
     <ShowcaseSection id="forms" title={t('showcase.forms.title')} description={t('showcase.forms.description')}>
       <SpecimenGrid>
-        <Specimen name="Form (react-hook-form + zod)" importFrom="@/components/ui/form" wide>
+        <Specimen name="Form (react-hook-form + zod)" importFrom="@launchkit/design-system" wide>
           <ProjectFormDemo />
         </Specimen>
-        <Specimen name="Calendar" importFrom="@/components/ui/calendar">
+        <Specimen name="Calendar" importFrom="@launchkit/design-system">
           <Calendar
             mode="single"
             selected={calendarDate}
@@ -149,7 +161,7 @@ export function FormsSection() {
             className="mx-auto"
           />
         </Specimen>
-        <Specimen name="Date inputs" importFrom="@/components/ui/date-picker-input">
+        <Specimen name="Date inputs" importFrom="@launchkit/design-system">
           <div className="space-y-5">
             <div>
               <Caption>DatePickerInput</Caption>

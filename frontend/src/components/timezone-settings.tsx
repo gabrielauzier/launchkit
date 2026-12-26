@@ -4,8 +4,7 @@ import { AlertTriangle, CalendarClock } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 import { toast } from 'sonner'
 
-import { Button } from '@/components/ui/button'
-import { Label } from '@/components/ui/label'
+import { Button, Label } from '@launchkit/design-system'
 import { TimezoneSelect } from '@/components/timezone-select'
 import { admin, type TimezoneSetting } from '@/lib/api'
 

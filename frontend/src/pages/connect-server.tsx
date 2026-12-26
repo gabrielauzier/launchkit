@@ -3,10 +3,7 @@ import { useNavigate, useSearchParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { setup, WORKSPACE_STORAGE_KEY } from '@/lib/api'
 import { getDesktopApi } from '@/lib/platform'
-import { Button } from '@/components/ui/button'
-import { Input } from '@/components/ui/input'
-import { Label } from '@/components/ui/label'
-import { Card, CardContent, CardFooter } from '@/components/ui/card'
+import { Button, Input, Label, Card, CardContent, CardFooter } from '@launchkit/design-system'
 import { ShellLogo } from '@/components/shell-logo'
 
 interface ConnectServerPageProps {
