@@ -19,6 +19,7 @@ import userEvent from '@testing-library/user-event'
 
 import i18n from '@/lib/i18n'
 import { SidebarStateProvider } from '@/contexts/sidebar-state-provider'
+import { DesignSystemBridge } from '@/components/design-system-bridge'
 
 /**
  * Retries and caching are useful in the app and only add flake in a test: a
@@ -66,17 +67,20 @@ export function renderWithProviders(
     return (
       <I18nextProvider i18n={i18n}>
         <QueryClientProvider client={queryClient}>
-          <SidebarStateProvider>
-            <MemoryRouter initialEntries={[route]}>
-              {path ? (
-                <Routes>
-                  <Route path={path} element={children} />
-                </Routes>
-              ) : (
-                children
-              )}
-            </MemoryRouter>
-          </SidebarStateProvider>
+          {/* The app mounts it too: package date components get the app's locales. */}
+          <DesignSystemBridge>
+            <SidebarStateProvider>
+              <MemoryRouter initialEntries={[route]}>
+                {path ? (
+                  <Routes>
+                    <Route path={path} element={children} />
+                  </Routes>
+                ) : (
+                  children
+                )}
+              </MemoryRouter>
+            </SidebarStateProvider>
+          </DesignSystemBridge>
         </QueryClientProvider>
       </I18nextProvider>
     )

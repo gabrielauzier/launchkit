@@ -11,31 +11,27 @@ import { useWorkspace } from '@/contexts/workspace-context'
 import { PageHeader } from '@/components/page-header'
 import { FileDropzone } from '@/components/file-dropzone'
 import { DeleteConfirmationDialog } from '@/components/delete-confirmation-dialog'
-import { Button } from '@/components/ui/button'
-import { Input } from '@/components/ui/input'
-import { Skeleton } from '@/components/ui/skeleton'
 import {
+  Button,
+  Input,
+  Skeleton,
   Dialog,
   DialogContent,
   DialogFooter,
   DialogHeader,
   DialogTitle,
-} from '@/components/ui/dialog'
-import {
   DropdownMenu,
   DropdownMenuContent,
   DropdownMenuItem,
   DropdownMenuSeparator,
   DropdownMenuTrigger,
-} from '@/components/ui/dropdown-menu'
-import {
   Table,
   TableBody,
   TableCell,
   TableHead,
   TableHeader,
   TableRow,
-} from '@/components/ui/table'
+} from '@launchkit/design-system'
 import type { StoredFile } from '@/types'
 
 export default function FilesPage() {

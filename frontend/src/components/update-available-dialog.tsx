@@ -18,9 +18,9 @@ import {
   DialogHeader,
   DialogTitle,
   DialogFooter,
-} from '@/components/ui/dialog'
-import { Button } from '@/components/ui/button'
-import { Switch } from '@/components/ui/switch'
+  Button,
+  Switch,
+} from '@launchkit/design-system'
 import { APP_VERSION } from '@/lib/build-info'
 import { useAutoUpdateCheck } from '@/hooks/use-auto-update-check'
 import { useLatestRelease } from '@/hooks/use-latest-release'

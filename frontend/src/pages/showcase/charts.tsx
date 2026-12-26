@@ -10,8 +10,18 @@ import {
   StatTile,
   type ChartSeries,
 } from '@/components/charts'
-import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table'
-import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+  Tabs,
+  TabsContent,
+  TabsList,
+  TabsTrigger,
+} from '@launchkit/design-system'
 import { useDisplayLocale } from '@/hooks/use-display-locale'
 import { ShowcaseSection, Specimen, SpecimenGrid } from './layout'
 import {

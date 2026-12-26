@@ -41,6 +41,24 @@ export default defineConfig([
           components: ['Link'],
         },
       ],
+      // The base components live in @launchkit/design-system. The app has no
+      // copy in components/ui, and the package is imported only through its
+      // entry and its stylesheet.
+      'no-restricted-imports': [
+        'error',
+        {
+          patterns: [
+            {
+              regex: '^(?:@/components/ui|(?:\\.\\.?/)+(?:.*/)?ui)(?:/|$)',
+              message: 'The base components come from @launchkit/design-system; components/ui no longer exists.',
+            },
+            {
+              regex: '^@launchkit/design-system/(?!styles\\.css$)',
+              message: "Import from '@launchkit/design-system' or '@launchkit/design-system/styles.css', never from a path inside the package.",
+            },
+          ],
+        },
+      ],
     },
   },
 ])

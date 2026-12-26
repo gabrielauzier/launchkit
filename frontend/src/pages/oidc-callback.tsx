@@ -1,7 +1,7 @@
 import { useEffect, useMemo } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useAuth } from '@/contexts/auth-context'
-import { Card, CardContent } from '@/components/ui/card'
+import { Card, CardContent } from '@launchkit/design-system'
 import { ShellLogo } from '@/components/shell-logo'
 
 export default function OIDCCallbackPage() {

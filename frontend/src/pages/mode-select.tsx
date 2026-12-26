@@ -2,8 +2,7 @@ import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { getDesktopApi } from '@/lib/platform'
-import { Button } from '@/components/ui/button'
-import { Card, CardContent, CardFooter } from '@/components/ui/card'
+import { Button, Card, CardContent, CardFooter } from '@launchkit/design-system'
 import { ShellLogo } from '@/components/shell-logo'
 
 function ModeCard({ title, description, children }: { title: string; description?: string; children: React.ReactNode }) {

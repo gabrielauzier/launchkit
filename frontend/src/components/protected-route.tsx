@@ -1,5 +1,6 @@
 import { Navigate } from 'react-router-dom'
 import { useAuth } from '@/contexts/auth-context'
+import { DesignSystemBridge } from '@/components/design-system-bridge'
 
 export function ProtectedRoute({ children }: { children: React.ReactNode }) {
   const { token, isLoading } = useAuth()
@@ -16,5 +17,7 @@ export function ProtectedRoute({ children }: { children: React.ReactNode }) {
     return <Navigate to="/login" replace />
   }
 
-  return <>{children}</>
+  // The bridge reads the admin formats, which need a session: mounted above
+  // the sign-in pages, its 401 sent the login page back to /login in a loop.
+  return <DesignSystemBridge>{children}</DesignSystemBridge>
 }

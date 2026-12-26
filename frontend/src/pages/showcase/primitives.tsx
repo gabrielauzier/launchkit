@@ -2,11 +2,20 @@ import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { toast } from 'sonner'
 import { Bell, ChevronDown, Copy, LogOut, Mail, Plus, Settings, Trash2, User } from 'lucide-react'
-import { Avatar, AvatarFallback, AvatarGroup, AvatarGroupCount } from '@/components/ui/avatar'
-import { Badge } from '@/components/ui/badge'
-import { Button } from '@/components/ui/button'
-import { Card, CardAction, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card'
 import {
+  Avatar,
+  AvatarFallback,
+  AvatarGroup,
+  AvatarGroupCount,
+  Badge,
+  Button,
+  Card,
+  CardAction,
+  CardContent,
+  CardDescription,
+  CardFooter,
+  CardHeader,
+  CardTitle,
   Command,
   CommandEmpty,
   CommandGroup,
@@ -14,8 +23,6 @@ import {
   CommandItem,
   CommandList,
   CommandSeparator,
-} from '@/components/ui/command'
-import {
   Dialog,
   DialogClose,
   DialogContent,
@@ -24,8 +31,6 @@ import {
   DialogHeader,
   DialogTitle,
   DialogTrigger,
-} from '@/components/ui/dialog'
-import {
   DropdownMenu,
   DropdownMenuCheckboxItem,
   DropdownMenuContent,
@@ -34,17 +39,36 @@ import {
   DropdownMenuSeparator,
   DropdownMenuShortcut,
   DropdownMenuTrigger,
-} from '@/components/ui/dropdown-menu'
-import { Input } from '@/components/ui/input'
-import { Label } from '@/components/ui/label'
-import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover'
-import { Select, SelectContent, SelectGroup, SelectItem, SelectLabel, SelectTrigger, SelectValue } from '@/components/ui/select'
-import { Separator } from '@/components/ui/separator'
-import { Skeleton } from '@/components/ui/skeleton'
-import { Switch } from '@/components/ui/switch'
-import { Table, TableBody, TableCaption, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table'
-import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
-import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip'
+  Input,
+  Label,
+  Popover,
+  PopoverContent,
+  PopoverTrigger,
+  Select,
+  SelectContent,
+  SelectGroup,
+  SelectItem,
+  SelectLabel,
+  SelectTrigger,
+  SelectValue,
+  Separator,
+  Skeleton,
+  Switch,
+  Table,
+  TableBody,
+  TableCaption,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+  Tabs,
+  TabsContent,
+  TabsList,
+  TabsTrigger,
+  Tooltip,
+  TooltipContent,
+  TooltipTrigger,
+} from '@launchkit/design-system'
 import { Caption, ShowcaseSection, Specimen, SpecimenGrid } from './layout'
 import { sampleRows } from './mock-data'
 
@@ -64,7 +88,7 @@ export function PrimitivesSection() {
   return (
     <ShowcaseSection id="primitives" title={t('showcase.primitives.title')} description={t('showcase.primitives.description')}>
       <SpecimenGrid>
-        <Specimen name="Button" importFrom="@/components/ui/button" wide>
+        <Specimen name="Button" importFrom="@launchkit/design-system" wide>
           <Caption>variant</Caption>
           <div className="flex flex-wrap gap-2">
             <Button>Default</Button>
@@ -85,7 +109,7 @@ export function PrimitivesSection() {
           </div>
         </Specimen>
 
-        <Specimen name="Badge" importFrom="@/components/ui/badge">
+        <Specimen name="Badge" importFrom="@launchkit/design-system">
           <div className="flex flex-wrap gap-2">
             <Badge>Default</Badge>
             <Badge variant="secondary">Secondary</Badge>
@@ -95,7 +119,7 @@ export function PrimitivesSection() {
           </div>
         </Specimen>
 
-        <Specimen name="Avatar" importFrom="@/components/ui/avatar">
+        <Specimen name="Avatar" importFrom="@launchkit/design-system">
           <div className="flex items-center gap-4">
             <Avatar><AvatarFallback>AL</AvatarFallback></Avatar>
             <Avatar className="size-10"><AvatarFallback className="bg-primary/10 text-primary">GH</AvatarFallback></Avatar>
@@ -108,7 +132,7 @@ export function PrimitivesSection() {
           </div>
         </Specimen>
 
-        <Specimen name="Card" importFrom="@/components/ui/card">
+        <Specimen name="Card" importFrom="@launchkit/design-system">
           <Card className="shadow-none">
             <CardHeader>
               <CardTitle>Team plan</CardTitle>
@@ -125,7 +149,7 @@ export function PrimitivesSection() {
           </Card>
         </Specimen>
 
-        <Specimen name="Input · Label · Switch" importFrom="@/components/ui/input">
+        <Specimen name="Input · Label · Switch" importFrom="@launchkit/design-system">
           <div className="space-y-4">
             <div className="space-y-1.5">
               <Label htmlFor="sc-email">Email</Label>
@@ -146,7 +170,7 @@ export function PrimitivesSection() {
           </div>
         </Specimen>
 
-        <Specimen name="Select" importFrom="@/components/ui/select">
+        <Specimen name="Select" importFrom="@launchkit/design-system">
           <Select defaultValue="editor">
             <SelectTrigger className="w-full">
               <SelectValue placeholder="Pick a role" />
@@ -171,7 +195,7 @@ export function PrimitivesSection() {
           </div>
         </Specimen>
 
-        <Specimen name="Tabs" importFrom="@/components/ui/tabs">
+        <Specimen name="Tabs" importFrom="@launchkit/design-system">
           <Tabs defaultValue="overview">
             <TabsList>
               <TabsTrigger value="overview">Overview</TabsTrigger>
@@ -184,7 +208,7 @@ export function PrimitivesSection() {
           </Tabs>
         </Specimen>
 
-        <Specimen name="Skeleton" importFrom="@/components/ui/skeleton">
+        <Specimen name="Skeleton" importFrom="@launchkit/design-system">
           <div className="flex items-center gap-3">
             <Skeleton className="h-10 w-10 rounded-full" />
             <div className="flex-1 space-y-2">
@@ -195,7 +219,7 @@ export function PrimitivesSection() {
           <Skeleton className="mt-4 h-24 w-full" />
         </Specimen>
 
-        <Specimen name="Dialog" importFrom="@/components/ui/dialog">
+        <Specimen name="Dialog" importFrom="@launchkit/design-system">
           <Dialog>
             <DialogTrigger asChild>
               <Button variant="outline">Open dialog</Button>
@@ -214,7 +238,7 @@ export function PrimitivesSection() {
           </Dialog>
         </Specimen>
 
-        <Specimen name="Dropdown menu" importFrom="@/components/ui/dropdown-menu">
+        <Specimen name="Dropdown menu" importFrom="@launchkit/design-system">
           <DropdownMenu>
             <DropdownMenuTrigger asChild>
               <Button variant="outline">Account <ChevronDown /></Button>
@@ -232,7 +256,7 @@ export function PrimitivesSection() {
           </DropdownMenu>
         </Specimen>
 
-        <Specimen name="Popover · Tooltip" importFrom="@/components/ui/popover">
+        <Specimen name="Popover · Tooltip" importFrom="@launchkit/design-system">
           <div className="flex flex-wrap gap-2">
             <Popover>
               <PopoverTrigger asChild>
@@ -266,7 +290,7 @@ export function PrimitivesSection() {
           </div>
         </Specimen>
 
-        <Specimen name="Command (combobox)" importFrom="@/components/ui/command">
+        <Specimen name="Command (combobox)" importFrom="@launchkit/design-system">
           {/* cmdk scrolls its first item into view on mount, so the demo
               mounts inside a popover — the way a combobox uses it anyway. */}
           <Popover>
@@ -296,7 +320,7 @@ export function PrimitivesSection() {
           <p className="mt-2 text-xs text-muted-foreground">The app-wide palette opens with ⌘K / Ctrl K.</p>
         </Specimen>
 
-        <Specimen name="Table" importFrom="@/components/ui/table" wide>
+        <Specimen name="Table" importFrom="@launchkit/design-system" wide>
           <Table>
             <TableCaption>Recent invoices (sample data).</TableCaption>
             <TableHeader>
